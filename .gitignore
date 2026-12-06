@@ -1,0 +1,31 @@
+# Dados locais e testes (não versionar)
+dados_originais/
+config_local*
+amostra/
+saidas_teste/
+.env
+.Renviron
+
+# Saídas recriáveis pelo código
+resultados/
+*.tif
+*.tiff
+
+# R / renv
+renv/library/
+renv/local/
+renv/staging/
+renv/sandbox/
+.Rproj.user/
+.Rhistory
+.RData
+*.Rproj
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Dados brutos (ver dados_brutos/LEIAME.md)
+dados_brutos/*
+!dados_brutos/LEIAME.md
