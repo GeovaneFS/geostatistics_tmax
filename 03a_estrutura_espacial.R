@@ -165,15 +165,15 @@ resumo_faixa_lat <- dados_decada %>%
 write_csv(resumo_faixa_lat, file.path(out_dir, "expl_02b_resumo_faixa_latitudinal.csv"))
 
 p_alt <- ggplot(dados_decada, aes(x=altitude, y=tmax_media)) +
-  geom_point(alpha=0.15, size=0.6, color="darkred") +
+  geom_point(alpha=0.15, size=0.6, color="#D55E00") +
   geom_smooth(method="lm", se=TRUE, color="black") +
   labs(title="Correlation: Tmax vs. Elevation", x="Elevation (m)", y="Mean Tmax (°C)") +
   theme_minimal()
 
 p_ndvi <- ggplot(dados_decada, aes(x=ndvi_media_decada, y=tmax_media)) +
-  geom_point(alpha=0.15, size=0.6, color="darkgreen") +
+  geom_point(alpha=0.15, size=0.6, color="#0072B2") +
   geom_smooth(method="lm", se=TRUE, color="black") +
-  labs(title="Correlation: Tmax vs. NDVI", x="Decadal Mean NDVI", y="Mean Tmax (°C)") +
+  labs(title="Correlation: Tmax vs. NDVI", x="Mean NDVI, 2010-2025", y="Mean Tmax (°C)") +
   theme_minimal()
 
 painel_correlacao <- p_alt + p_ndvi
